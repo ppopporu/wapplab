@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAPPLAB 조직도</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#8A5A12}a:hover{color:#5C3B08}
+.ph{border-radius:50%;object-fit:cover;object-position:50% 15%;background:#F3E6CF;flex-shrink:0}
+.nm{font-family:'Jua',sans-serif;color:#2B1D0E;margin:0}
+.rl{font-size:12px;font-weight:700;letter-spacing:.06em;margin:0}
+.tg{font-size:13px;line-height:1.5;color:#5A4632;margin:0}
+.pb{border:0;padding:0;margin:0;background:none;border-radius:50%;cursor:zoom-in;flex-shrink:0;display:block;line-height:0}
+.pb img{transition:transform .2s}.pb:hover img{transform:scale(1.06)}
+.mem{background:#FFFFFF;border-radius:20px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;border:2px solid #EAD9BC}
+.top,.labs,.bar{width:100%;max-width:1540px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px) minmax(0,1fr);align-items:center;gap:0}
+.labs{display:grid;grid-template-columns:44fr 58fr 44fr;gap:clamp(20px,2.6vw,40px);align-items:start}
+.lab{min-width:0;display:flex;flex-direction:column;align-items:center}
+.m4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.m2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mdl{position:relative;display:flex;gap:clamp(20px,3vw,40px);align-items:center;background:#FFF6E6;border-radius:32px;padding:clamp(20px,3vw,32px);max-width:min(1080px,94vw);max-height:92vh;overflow:auto;box-sizing:border-box}
+.mdl img{width:min(480px,38vw);height:auto;aspect-ratio:3/4}
+@media (max-width:1180px){.top{grid-template-columns:1fr;justify-items:center;gap:0}.sp{display:none}.pmo{flex-direction:column}.dash{width:0!important;height:28px;border-top:0!important;border-left:3px dashed #B98B4A}.labs{grid-template-columns:repeat(2,minmax(0,1fr))}.lab.nx{grid-column:1/-1;order:-1}.bar,.drop{display:none}.gapn{display:block!important}}
+@media (max-width:760px){.labs{grid-template-columns:1fr}.lab.nx{order:0}.m4{grid-template-columns:repeat(2,minmax(0,1fr))}.mdl{flex-direction:column;align-items:stretch}.mdl img{width:min(320px,70vw);align-self:center}.mtx{width:auto!important}.mtx h2{font-size:48px!important}}
+@media (max-width:420px){.m2{grid-template-columns:1fr}}
+
+.modal[hidden]{display:none}
+.modal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:3vw;box-sizing:border-box}
+.modal .bd{position:absolute;inset:0;border:0;padding:0;margin:0;background:rgba(43,29,14,.72);cursor:zoom-out}
+.mdl img{object-fit:cover;object-position:50% 20%;border-radius:24px;background:#F3E6CF;flex-shrink:0}
+.mtx{display:flex;flex-direction:column;gap:14px;width:420px;min-width:0}
+.cls{align-self:flex-start;margin-top:12px;min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#2B1D0E;color:#FFF6E6;font-family:'Noto Sans KR',sans-serif;font-size:16px;font-weight:700;cursor:pointer;white-space:nowrap}
+</style>
+</head>
+<body>
+<div style="position: relative; width: 100%; min-height: 100vh; box-sizing: border-box; padding: clamp(28px, 4vw, 56px) clamp(16px, 4vw, 70px) 48px; font-family: 'Noto Sans KR', sans-serif; color: #2B1D0E; background-color: #FFF6E6; background-image: linear-gradient(#F4E3C3 2px, transparent 2px), linear-gradient(90deg, #F4E3C3 2px, transparent 2px); background-size: 56px 56px; display: flex; flex-direction: column; align-items: center">
+
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; margin-bottom: clamp(20px, 3vw, 36px); text-align: center">
+    <div style="background: #2B1D0E; color: #FFD27A; font-size: 13px; font-weight: 700; letter-spacing: .2em; padding: 6px 16px; border-radius: 999px">WAPPLAB ORGANIZATION</div>
+    <h1 class="nm" style="font-size: clamp(38px, 5vw, 64px); line-height: 1.1">와플랩 조직도</h1>
+    <p style="margin: 0; font-size: clamp(16px, 1.6vw, 20px); color: #5A4632">오늘도 칸칸이, 바삭하게 굽고 있는 <b style="color: #E0A030">12명</b>의 사람들</p>
+  </div>
+
+  <div class="top">
+    <div class="sp"></div>
+    <div style="background: #2B1D0E; color: #FFF6E6; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; box-shadow: 0 10px 0 #E0A030">
+      <button class="pb" type="button" data-p="eric" aria-label="에릭 사진 크게 보기"><img class="ph" src="./assets/7419b9f6120da9992f6f682aaa696148.png" alt="에릭" style="width: 132px; height: 132px; border: 5px solid #E0A030"></button>
+      <p class="rl" style="color: #FFD27A">대표이사 · Chief Wapplab Officer</p>
+      <h2 class="nm" style="font-size: 40px; color: #FFF6E6">에릭</h2>
+      <p class="tg" style="color: #EBD9BD">AI 반죽, UX 토핑, 전략 시럽까지.<br>세 Lab을 한 판의 와플로 완성하는 총괄 셰프</p>
+    </div>
+    <div class="pmo" style="display: flex; align-items: center; min-width: 0">
+      <div class="dash" style="width: clamp(24px, 4vw, 70px); border-top: 3px dashed #B98B4A; flex-shrink: 0"></div>
+      <div style="background: #FFFFFF; border: 3px solid #2B1D0E; border-radius: 24px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; width: 380px; max-width: 100%; box-sizing: border-box">
+        <button class="pb" type="button" data-p="logan" aria-label="로건 사진 크게 보기"><img class="ph" src="./assets/910a19b3b42d87f27c739642c8ec3f38.png" alt="로건" style="width: 92px; height: 92px"></button>
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <p class="rl" style="color: #8A5A12">PMO 리더 · 프로젝트 관리자</p>
+          <h3 class="nm" style="font-size: 30px">로건</h3>
+          <p class="tg">걸어 다니는 간트 차트. 셔츠 줄무늬처럼 일정도 한 줄씩 정렬, 마감은 칸칸이 사수</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drop" style="width: 3px; height: 40px; background: #2B1D0E"></div>
+  <div class="bar" style="display: flex; justify-content: center"><div class="drop" style="width: 71.4%; height: 3px; background: #2B1D0E"></div></div>
+  <div class="gapn" style="height: 28px; display: none"></div>
+
+  <div class="labs">
+
+    <div class="lab">
+      <div class="drop" style="width: 3px; height: 32px; background: #2B1D0E"></div>
+      <div style="width: 100%; box-sizing: border-box; background: #FFFBF3; border: 3px solid #D9482B; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <h2 class="nm" style="font-size: 34px; color: #B8361C">CoreLab</h2>
+          <p class="tg">AI · 데이터 분석 · 서비스 개발. 데이터를 반죽해 AI로 굽고, 서비스로 내놓는 주방</p>
+        </div>
+        <div style="background: #D9482B; border-radius: 22px; padding: 16px; display: flex; align-items: center; gap: 16px">
+          <button class="pb" type="button" data-p="monty" aria-label="몬티 사진 크게 보기"><img class="ph" src="./assets/d7f1738c89ed3ce470d5bb8692e88aa4.png" alt="몬티" style="width: 100px; height: 100px; border: 4px solid #FFFFFF"></button>
+          <div style="display: flex; flex-direction: column; gap: 4px">
+            <p class="rl" style="color: #FFE2D6">LEADER</p>
+            <h3 class="nm" style="font-size: 30px; color: #FFFFFF">몬티</h3>
+            <p class="tg" style="color: #FFF1EA">모델 설계부터 서비스 배포까지. 넥타이처럼 AI 파이프라인도 단정하게</p>
+          </div>
+        </div>
+        <div class="m2">
+          <div class="mem"><button class="pb" type="button" data-p="jay" aria-label="제이 사진 크게 보기"><img class="ph" src="./assets/f8d622d5b4f2e759ae057b2701995078.png" alt="제이" style="width: 92px; height: 92px"></button><h4 class="nm" style="font-size: 24px">제이</h4><p class="tg">데이터는 거짓말 안 한다, 전처리만 했다면. 정제의 달인</p></div>
+          <div class="mem"><button class="pb" type="button" data-p="anne" aria-label="앤 사진 크게 보기"><img class="ph" src="./assets/fb6b8818c5fe25398f1602d34665978c.png" alt="앤" style="width: 92px; height: 92px"></button><h4 class="nm" style="font-size: 24px">앤</h4><p class="tg">학습은 모델이, 검증은 앤이. 정확도 1%에 진심인 분석가</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lab nx">
+      <div class="drop" style="width: 3px; height: 32px; background: #2B1D0E"></div>
+      <div style="width: 100%; box-sizing: border-box; background: #F5FAFD; border: 3px solid #1F78A8; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <h2 class="nm" style="font-size: 34px; color: #17608A">NexusLab</h2>
+          <p class="tg">UI/UX · 응용 프로그램 개발. 사용자 손끝에 닿는 모든 화면을 짓는 최대 인원 공방</p>
+        </div>
+        <div style="background: #1F78A8; border-radius: 22px; padding: 16px; display: flex; align-items: center; gap: 16px">
+          <button class="pb" type="button" data-p="farmer" aria-label="파머 사진 크게 보기"><img class="ph" src="./assets/886c8ad8b8c7b1e59383250c5c9d4196.png" alt="파머" style="width: 100px; height: 100px; border: 4px solid #FFFFFF"></button>
+          <div style="display: flex; flex-direction: column; gap: 4px">
+            <p class="rl" style="color: #D6ECF8">LEADER</p>
+            <h3 class="nm" style="font-size: 30px; color: #FFFFFF">파머</h3>
+            <p class="tg" style="color: #EAF5FB">이름부터 Farmer. 화면마다 사용성을 심고 앱으로 수확하는 리더</p>
+          </div>
+        </div>
+        <div class="m4">
+          <div class="mem" style="padding: 14px 8px"><button class="pb" type="button" data-p="dorothy" aria-label="도로시 사진 크게 보기"><img class="ph" src="./assets/b80554e5ccb95b005a6c66ff702e128b.png" alt="도로시" style="width: 84px; height: 84px"></button><h4 class="nm" style="font-size: 22px">도로시</h4><p class="tg" style="font-size: 12px">노란 벽돌길 대신 유저 플로우 길 안내</p></div>
+          <div class="mem" style="padding: 14px 8px"><button class="pb" type="button" data-p="johnny" aria-label="조니 사진 크게 보기"><img class="ph" src="./assets/31421fca1e6b7648e06d3a9bc7b0f00e.png" alt="조니" style="width: 84px; height: 84px"></button><h4 class="nm" style="font-size: 22px">조니</h4><p class="tg" style="font-size: 12px">올블랙 출근, 앱도 다크모드부터</p></div>
+          <div class="mem" style="padding: 14px 8px"><button class="pb" type="button" data-p="gabi" aria-label="가비 사진 크게 보기"><img class="ph" src="./assets/aae34c7a6d4450df98017e6360babb2f.png" alt="가비" style="width: 84px; height: 84px"></button><h4 class="nm" style="font-size: 22px">가비</h4><p class="tg" style="font-size: 12px">카디건처럼 포근한 UX, 버튼 하나도 손에 감기게</p></div>
+          <div class="mem" style="padding: 14px 8px"><button class="pb" type="button" data-p="dani" aria-label="다니 사진 크게 보기"><img class="ph" src="./assets/6542dcb347ed7f93e97e875854f55c8b.png" alt="다니" style="width: 84px; height: 84px"></button><h4 class="nm" style="font-size: 22px">다니</h4><p class="tg" style="font-size: 12px">꼬불꼬불한 요구사항도 매끈한 화면으로 펴는 사람</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lab">
+      <div class="drop" style="width: 3px; height: 32px; background: #2B1D0E"></div>
+      <div style="width: 100%; box-sizing: border-box; background: #FAF6FD; border: 3px solid #6B4C9A; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <h2 class="nm" style="font-size: 34px; color: #573A82">OrbitLab</h2>
+          <p class="tg">전략 · 기획 · 마케팅. 시장의 궤도를 읽고 와플랩을 세상에 쏘아 올리는 2인 관제탑</p>
+        </div>
+        <div style="background: #6B4C9A; border-radius: 22px; padding: 16px; display: flex; align-items: center; gap: 16px">
+          <button class="pb" type="button" data-p="judy" aria-label="주디 사진 크게 보기"><img class="ph" src="./assets/9bcf359f5f904f07c69d833882a8f8a6.png" alt="주디" style="width: 100px; height: 100px; border: 4px solid #FFFFFF"></button>
+          <div style="display: flex; flex-direction: column; gap: 4px">
+            <p class="rl" style="color: #E6DCF4">LEADER</p>
+            <h3 class="nm" style="font-size: 30px; color: #FFFFFF">주디</h3>
+            <p class="tg" style="color: #F3EEFA">미소 120%로 전략 궤도를 설계. 목표 이탈률 0%</p>
+          </div>
+        </div>
+        <div class="mem" style="flex-direction: row; text-align: left; gap: 16px; padding: 16px">
+          <button class="pb" type="button" data-p="yuel" aria-label="유엘 사진 크게 보기"><img class="ph" src="./assets/ee2b1569c28b720fa65f17922b311f57.png" alt="유엘" style="width: 92px; height: 92px"></button>
+          <div style="display: flex; flex-direction: column; gap: 4px"><h4 class="nm" style="font-size: 24px">유엘</h4><p class="tg">기획서는 탄탄하게, 마케팅은 바삭하게. 새 시장에 착륙 지점을 찍는 사람</p></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <p style="margin: 40px 0 0; font-size: 16px; color: #6B5540; text-align: center">와플은 칸이 많을수록 맛있다. <b style="color: #2B1D0E">각자의 칸에서 빛나는 팀, WAPPLAB</b></p>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-name">
+  <button type="button" class="bd" data-close aria-label="닫기"></button>
+  <div class="mdl" id="m-box">
+    <img id="m-img" src="" alt="">
+    <div class="mtx">
+      <p class="rl" id="m-team" style="font-size:15px"></p>
+      <h2 class="nm" id="m-name" style="font-size:clamp(44px,5vw,72px);line-height:1.05"></h2>
+      <p id="m-role" style="margin:0;font-size:20px;font-weight:700;color:#2B1D0E"></p>
+      <p class="tg" id="m-tag" style="font-size:18px;line-height:1.6"></p>
+      <button type="button" class="cls" data-close>닫기</button>
+    </div>
+  </div>
+</div>
+<script>
+const PEOPLE = {
+ "eric": {
+  "name": "에릭",
+  "team": "WAPPLAB",
+  "role": "대표이사 · Chief Wapplab Officer",
+  "tag": "AI 반죽, UX 토핑, 전략 시럽까지. 세 Lab을 한 판의 와플로 완성하는 총괄 셰프",
+  "src": "./assets/7419b9f6120da9992f6f682aaa696148.png",
+  "color": "#C98A1E"
+ },
+ "logan": {
+  "name": "로건",
+  "team": "PMO",
+  "role": "PMO 리더 · 프로젝트 관리자",
+  "tag": "걸어 다니는 간트 차트. 셔츠 줄무늬처럼 일정도 한 줄씩 정렬, 마감은 칸칸이 사수",
+  "src": "./assets/910a19b3b42d87f27c739642c8ec3f38.png",
+  "color": "#8A5A12"
+ },
+ "monty": {
+  "name": "몬티",
+  "team": "CORELAB · AI · 데이터 분석 · 서비스 개발",
+  "role": "CoreLab 리더",
+  "tag": "모델 설계부터 서비스 배포까지. 넥타이처럼 AI 파이프라인도 단정하게",
+  "src": "./assets/d7f1738c89ed3ce470d5bb8692e88aa4.png",
+  "color": "#D9482B"
+ },
+ "jay": {
+  "name": "제이",
+  "team": "CORELAB · AI · 데이터 분석 · 서비스 개발",
+  "role": "CoreLab 팀원",
+  "tag": "데이터는 거짓말 안 한다, 전처리만 했다면. 정제의 달인",
+  "src": "./assets/f8d622d5b4f2e759ae057b2701995078.png",
+  "color": "#D9482B"
+ },
+ "anne": {
+  "name": "앤",
+  "team": "CORELAB · AI · 데이터 분석 · 서비스 개발",
+  "role": "CoreLab 팀원",
+  "tag": "학습은 모델이, 검증은 앤이. 정확도 1%에 진심인 분석가",
+  "src": "./assets/fb6b8818c5fe25398f1602d34665978c.png",
+  "color": "#D9482B"
+ },
+ "farmer": {
+  "name": "파머",
+  "team": "NEXUSLAB · UI/UX · 응용 프로그램 개발",
+  "role": "NexusLab 리더",
+  "tag": "이름부터 Farmer. 화면마다 사용성을 심고 앱으로 수확하는 리더",
+  "src": "./assets/886c8ad8b8c7b1e59383250c5c9d4196.png",
+  "color": "#1F78A8"
+ },
+ "dorothy": {
+  "name": "도로시",
+  "team": "NEXUSLAB · UI/UX · 응용 프로그램 개발",
+  "role": "NexusLab 팀원",
+  "tag": "노란 벽돌길 대신 유저 플로우 길 안내",
+  "src": "./assets/b80554e5ccb95b005a6c66ff702e128b.png",
+  "color": "#1F78A8"
+ },
+ "johnny": {
+  "name": "조니",
+  "team": "NEXUSLAB · UI/UX · 응용 프로그램 개발",
+  "role": "NexusLab 팀원",
+  "tag": "올블랙 출근, 앱도 다크모드부터",
+  "src": "./assets/31421fca1e6b7648e06d3a9bc7b0f00e.png",
+  "color": "#1F78A8"
+ },
+ "gabi": {
+  "name": "가비",
+  "team": "NEXUSLAB · UI/UX · 응용 프로그램 개발",
+  "role": "NexusLab 팀원",
+  "tag": "카디건처럼 포근한 UX, 버튼 하나도 손에 감기게",
+  "src": "./assets/aae34c7a6d4450df98017e6360babb2f.png",
+  "color": "#1F78A8"
+ },
+ "dani": {
+  "name": "다니",
+  "team": "NEXUSLAB · UI/UX · 응용 프로그램 개발",
+  "role": "NexusLab 팀원",
+  "tag": "꼬불꼬불한 요구사항도 매끈한 화면으로 펴는 사람",
+  "src": "./assets/6542dcb347ed7f93e97e875854f55c8b.png",
+  "color": "#1F78A8"
+ },
+ "judy": {
+  "name": "주디",
+  "team": "ORBITLAB · 전략 · 기획 · 마케팅",
+  "role": "OrbitLab 리더",
+  "tag": "미소 120%로 전략 궤도를 설계. 목표 이탈률 0%",
+  "src": "./assets/9bcf359f5f904f07c69d833882a8f8a6.png",
+  "color": "#6B4C9A"
+ },
+ "yuel": {
+  "name": "유엘",
+  "team": "ORBITLAB · 전략 · 기획 · 마케팅",
+  "role": "OrbitLab 팀원",
+  "tag": "기획서는 탄탄하게, 마케팅은 바삭하게. 새 시장에 착륙 지점을 찍는 사람",
+  "src": "./assets/ee2b1569c28b720fa65f17922b311f57.png",
+  "color": "#6B4C9A"
+ }
+};
+const modal = document.getElementById('modal');
+let last = null;
+function openP(k) {
+  const p = PEOPLE[k]; if (!p) return;
+  last = document.activeElement;
+  const img = document.getElementById('m-img'); img.src = p.src; img.alt = p.name;
+  document.getElementById('m-team').textContent = p.team;
+  document.getElementById('m-team').style.color = p.color;
+  document.getElementById('m-name').textContent = p.name;
+  document.getElementById('m-role').textContent = p.role;
+  document.getElementById('m-tag').textContent = p.tag;
+  const box = document.getElementById('m-box');
+  box.style.border = '4px solid ' + p.color; box.style.boxShadow = '0 14px 0 ' + p.color;
+  modal.hidden = false; document.body.style.overflow = 'hidden';
+  modal.querySelector('.cls').focus();
+}
+function closeM() { modal.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); }
+document.querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => openP(b.dataset.p)));
+modal.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeM));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeM(); });
+</script>
+</body>
+</html>
